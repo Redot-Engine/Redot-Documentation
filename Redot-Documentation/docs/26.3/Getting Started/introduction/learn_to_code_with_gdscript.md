@@ -2,8 +2,12 @@
 
 In Redot, you can write code using the GDScript and C# programming languages.
 
-If you are new to programming, GDScript is designed to be simpler, and therefor, both faster and easier to learn. 
-While GDScript is not an all-purpose programming language like C#, the techniques you will learn with it will apply to other programming languages. It has similarities to Python and Lua.
+If you are new to programming, GDScript is designed to be simpler and therefore, 
+both faster and easier to learn. 
+
+While GDScript is not an all-purpose programming language like C#, the techniques 
+you will learn with it will apply to other programming languages. 
+It has similarities to Python and Lua.
 
 Note that it is completely normal for a programmer to learn and use multiple
 languages. Programming languages have more similarities than differences, so
